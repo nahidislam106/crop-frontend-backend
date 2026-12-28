@@ -1,0 +1,63 @@
+{
+ "features": [
+  "N",
+  "P",
+  "K",
+  "temperature",
+  "humidity",
+  "ph",
+  "EC"
+ ],
+ "classes": [
+  "Balsam Apple",
+  "Cauliflower",
+  "Chili",
+  "Cucumber",
+  "apple",
+  "banana",
+  "blackgram",
+  "chickpea",
+  "coconut",
+  "coffee",
+  "cotton",
+  "grapes",
+  "jute",
+  "kidneybeans",
+  "lentil",
+  "maize",
+  "mango",
+  "mothbeans",
+  "mungbean",
+  "muskmelon",
+  "orange",
+  "papaya",
+  "pigeonpeas",
+  "pomegranate",
+  "rice",
+  "watermelon"
+ ],
+ "train_min": {
+  "N": 0.0,
+  "P": 0.0,
+  "K": 0.0,
+  "temperature": 8.825674745,
+  "humidity": 0.0,
+  "ph": 0.2371292202,
+  "EC": 1.2
+ },
+ "train_max": {
+  "N": 140.0,
+  "P": 145.0,
+  "K": 205.0,
+  "temperature": 43.67549305,
+  "humidity": 99.98187601,
+  "ph": 9.93509073,
+  "EC": 7.5
+ },
+ "cv_accuracy": 0.9673,
+ "holdout_accuracy": 0.977,
+ "cv_precision": 0.9692,
+ "cv_recall": 0.9673,
+ "cv_f1": 0.9673,
+ "calibration_T": 0.484
+}
